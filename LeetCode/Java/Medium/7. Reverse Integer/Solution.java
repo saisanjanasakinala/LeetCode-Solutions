@@ -6,7 +6,7 @@ class Solution {
             rev=rev*10+digit;
             x=x/10;
         }
-        if(rev>Integer.MAX_VALUE || rev<Integer.MIN_VALUE){
+        if(rev>2147483647L || rev< -2147483647L){
             return 0;
         }
         return (int)rev;

@@ -1,6 +1,6 @@
 # 📝 7. Reverse Integer (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/reverse-integer/)
+🔗 [Problem Link](https://leetcode.com/problems/reverse-integer)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -19,7 +19,7 @@ Given a signed 32-bit integer  `x` , return  `x`  *with its digits reversed* . I
 
 **Assume the environment does not allow you to store 64-bit integers (signed or unsigned).**
 
-**Example 1:**
+OriginalJava **Example 1:**
 
 ```
 Input: x = 123
