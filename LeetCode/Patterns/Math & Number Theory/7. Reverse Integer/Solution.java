@@ -3,7 +3,7 @@ class Solution {
         int rev=0;
         while(x!=0){
             int digit=x%10;
-            rev=rev*10+digit;
+            rev=rev*10L+digit;
             x=x/10;
         }
         if(rev>2147483647L || rev< -2147483647L){
