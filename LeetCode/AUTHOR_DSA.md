@@ -26,7 +26,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Three Divisors](./Java/Easy/2083. Three Divisors/)
 - [ ] Perfect Number
 - [x] [Divisor Game](./Java/Easy/1086. Divisor Game/)
-- [x] [Find the Winning Player in Coin Game](./Java/Easy/Find the Winning Player in Coin Game/)
+- [x] [Find the Winning Player in Coin Game](./Java/Easy/3511. Find the Winning Player in Coin Game/)
 
 ### 📂 MODULE  2.4: PRIME NUMBERS & RANGE MATH
 - [x] [Count Primes](./Java/Medium/204. Count Primes/)
