@@ -1,6 +1,6 @@
 # 📝 Minimum Cuts to Divide a Circle (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/?envType=problem-list-v2&envId=math)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
