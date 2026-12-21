@@ -1,6 +1,6 @@
 # 📝 Count Distinct Numbers on Board (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/count-distinct-numbers-on-board)
+🔗 [Problem Link](https://leetcode.com/problems/count-distinct-numbers-on-board/?envType=problem-list-v2&envId=math)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
