@@ -1,6 +1,6 @@
 # 📝 Calculate Delayed Arrival Time (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/calculate-delayed-arrival-time/?envType=problem-list-v2&envId=math)
+🔗 [Problem Link](https://leetcode.com/problems/calculate-delayed-arrival-time)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
