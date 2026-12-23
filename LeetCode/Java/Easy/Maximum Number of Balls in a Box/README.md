@@ -1,6 +1,6 @@
 # 📝 Maximum Number of Balls in a Box (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximum-number-of-balls-in-a-box/?envType=problem-list-v2&envId=math)
+🔗 [Problem Link](https://leetcode.com/problems/maximum-number-of-balls-in-a-box)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
