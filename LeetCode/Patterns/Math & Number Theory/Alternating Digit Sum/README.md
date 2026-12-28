@@ -1,6 +1,6 @@
 # 📝 Alternating Digit Sum (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/alternating-digit-sum)
+🔗 [Problem Link](https://leetcode.com/problems/alternating-digit-sum/?envType=problem-list-v2&envId=math)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
